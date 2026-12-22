@@ -120,10 +120,12 @@
 # 🎯 Current Learning Path
 
 * ✅ CompTIA CySA+
+* ✅ CompTIA Pentest+
 * ✅ ISC2 Certified in Cybersecurity
+* ✅ Azure AI 901
 * 🔄 SOC Analyst Labs
 * 🔄 Linux / RHCSA Path
-* 🔄 AWS Cloud Security
+* 🔄 Azure Cloud Security
 * 🔄 Python Security Automation
 * 🔄 DevSecOps: Docker, CI/CD, Terraform, Kubernetes
 
