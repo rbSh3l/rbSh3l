@@ -1,11 +1,11 @@
 # 👨‍💻 About Me
 
 * 😄 **Name:** Raeon Bryan
-* 🛡️ **Focus:** Cybersecurity, SOC Analysis, DevSecOps, Cloud Security, and Secure Software Engineering
+* 🛡️ **Focus:** Cybersecurity, SOC Analysis, DevSecOps, Network Security, Cloud Security, and Secure Software Engineering
 * 🎓 **Education:** M.S. Cybersecurity & Information Assurance — WGU
 * 💼 **Experience:** Eight (8) years of experience in IT/Cybersecurity
-* 🏅 **Certifications:** CompTIA CySA+ | ISC2 Certified in Cybersecurity
-* 🔍 **Interests:** Threat Hunting, SIEM Monitoring, Linux, Python Automation, Cloud Security, and Security Engineering
+* 🏅 **Certifications:** CompTIA Pentest+| CompTIA CySA+ | ISC2 Certified in Cybersecurity
+* 🔍 **Interests:** Threat Hunting, SIEM Monitoring, Linux, Python Automation, Network Security, Cloud Security, and Security Engineering
 * 🚀 **Goal:** Building secure systems, automating defenses, and growing into a DevSecOps / Security Engineer role
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/raeon-bryan-bb4924137/)
@@ -88,7 +88,7 @@
 * Practiced scripting fundamentals for cybersecurity workflows
 * Tools: Python, Bash, PowerShell
 
-## ☁️ Cloud Security Lab
+## ☁️ Network/Cloud Security Lab
 
 * Built beginner cloud security projects focused on IAM, storage security, logging, and monitoring
 * Practiced least privilege, access control, and secure cloud configuration
